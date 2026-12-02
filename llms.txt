@@ -32,6 +32,7 @@
 - Senior Strategic Product Manager, Data Analytics Labs, Boeing (Apr 2018 – Jul 2020, Frankfurt, Germany)
   - Turned aviation data into revenue: built a B2B2C data marketplace serving 150+ airline operators.
   - Launched Map-Kit and an analytics suite; reduced cloud costs by 45%.
+  - Patent: Co-invented an ML landing technique that combines weather forecasts with simulation, filed as a Boeing patent.
   - Boeing Star Performer Award, 2018.
 
 ## Enterprise systems (2006 → 2018)
